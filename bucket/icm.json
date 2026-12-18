@@ -1,0 +1,30 @@
+{
+  "version": "1.2.1",
+  "description": "Portable memory, local knowledge graph, and safe cleanup for coding agents",
+  "homepage": "https://github.com/Akashdeep-Patra/icm-agent-memory",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Akashdeep-Patra/icm-agent-memory/releases/download/v1.2.1/icm-windows-amd64.exe#/icm.exe",
+      "hash": "0e3d0e7b4c576b7db22c8691e2c8cb72e36501a235d81d47a1c5709dbadaf153"
+    },
+    "arm64": {
+      "url": "https://github.com/Akashdeep-Patra/icm-agent-memory/releases/download/v1.2.1/icm-windows-arm64.exe#/icm.exe",
+      "hash": "0415905bc44602c8e59bda0634c985311f49a6d5ae9602f729300c69bf3e3e22"
+    }
+  },
+  "bin": "icm.exe",
+  "checkver": {
+    "github": "https://github.com/Akashdeep-Patra/icm-agent-memory"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Akashdeep-Patra/icm-agent-memory/releases/download/v$version/icm-windows-amd64.exe#/icm.exe"
+      },
+      "arm64": {
+        "url": "https://github.com/Akashdeep-Patra/icm-agent-memory/releases/download/v$version/icm-windows-arm64.exe#/icm.exe"
+      }
+    }
+  }
+}
